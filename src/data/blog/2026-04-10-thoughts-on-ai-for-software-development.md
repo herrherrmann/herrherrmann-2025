@@ -1,5 +1,5 @@
 ---
-title: 'Thoughts on AI for software development'
+title: 'Thoughts on AI for software development (pt. 1)'
 date: 2026-04-10
 language: 'en'
 tags:
@@ -7,6 +7,8 @@ tags:
 ---
 
 I’ve been trying to arrange my thoughts around AI (coding assistants, vibe coding, etc.) in the context of being a software developer. This is a collection of articles and essays that helped me make up my mind a bit, and gain the perspective I have today. You can dig deeper into certain angles by following the linked sources – They will also contain more nuance than the excerpts I’ve highlighted here, of course.
+
+This is part 1, part 2 is here: [Thoughts on AI (pt. 2)](/blog/thoughts-on-ai-pt-2/)
 
 ## Disclaimer
 
@@ -136,3 +138,5 @@ In general, I see myself moving more and more away from social media and search 
 ## Verdict
 
 It’s difficult to close this loose collection of links and opinions with a proper verdict. I guess, if it wasn’t clear enough by now, I’m rather sceptical about how well the AI trend will play out for our already-strained software development industry. Makers of AI tools are high on their own supply (at least for marketing purposes), developments seem random and unpredictable, and it’s very difficult for me to justify the ethical footprint of using such tools. Seeing how it’s going so far does not really inspire confidence that things will significantly improve, neither on an ethical level, nor on a productivity level. Hopefully, I’m wrong!
+
+**Update:** I’ve published a second part of this "series": [Thoughts on AI (pt. 2)](/blog/thoughts-on-ai-pt-2/)
