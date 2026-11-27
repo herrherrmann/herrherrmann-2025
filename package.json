@@ -28,8 +28,8 @@
     "astro": "7.4.12"
   },
   "engines": {
-    "npm": "11.12.1",
-    "node": "24.15.0"
+    "npm": "11.20.0",
+    "node": "26.13.1"
   },
   "devDependencies": {
     "prettier": "3.10.1",
