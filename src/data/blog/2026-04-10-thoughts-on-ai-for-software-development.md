@@ -12,10 +12,11 @@ This is part 1, part 2 is here: [Thoughts on AI (pt. 2)](/blog/thoughts-on-ai-pt
 
 ## Disclaimer
 
-I am by no means an AI/LLM expert. I know the basics about how these systems work, and have used these tools so far:
+I am not an AI/LLM expert. I know the basics about how these systems work, and have used these tools so far:
 
-- GitHub Copilot (autocompletions, chat sidebar, GitHub PR reviews by Copilot)
-- Mistral Le Chat
+- Claude Code (e.g. for writing unit tests or reviewing pull requests)
+- GitHub Copilot (autocompletions, chat sidebar, pull request reviews by Copilot)
+- Mistral Vibe (formerly known as "Le Chat")
 - Google Gemini (chat)
 - Kagi Quick Answer (search summarizations)
 
